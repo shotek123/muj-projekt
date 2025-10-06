@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.0">
+    <attributes>
+        <attribute name="name" value=""/>
+        <attribute name="authors" value="doudaondrej245"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-09-23 11:15:59 dop."/>
+        <attribute name="created" value="ZG91ZGFvbmRyZWoyNDU7VTAxLTA4LUtIOzIwMjUtMDktMjM7MTE6MDM6MzcgZG9wLjszMzM5"/>
+        <attribute name="edited" value="ZG91ZGFvbmRyZWoyNDU7VTAxLTA4LUtIOzIwMjUtMDktMjM7MTE6MTU6NTkgZG9wLjsxOzM0NTQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, r, s, pocitadlo" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <assign variable="pocitadlo" expression="0"/>
+            <for variable="r" start="0" end="n" direction="inc" step="1">
+                <for variable="s" start="0" end="n" direction="inc" step="1">
+                    <output expression="(s *r) &amp; &quot; &quot;" newline="False"/>
+                    <assign variable="pocitadlo" expression="pocitadlo +1"/>
+                </for>
+                <output expression="&quot;&quot;" newline="True"/>
+            </for>
+            <output expression="&quot;po&#269;et pr&#367;chod&#367;: &quot; &amp; pocitadlo" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
